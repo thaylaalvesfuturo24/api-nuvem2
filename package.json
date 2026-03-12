@@ -1,0 +1,13 @@
+{
+"name": "api-nuvem",
+"version": "1.0.0",
+"description": "API simples para aula da nuvem",
+"main": "server.js",
+
+"scripts": {
+"start": "node server.js"
+},
+"dependencies": {
+    "express": "^4.10.1"
+}
+}
